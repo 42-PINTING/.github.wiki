@@ -1,8 +1,3 @@
-## 참여한 사람들
-* FE          : [하주영](https://github.com/contemplation-person), 원재윤
-* BE          : 김수환
-* PM & design : 이상원
-
 ## 레포지토리 
 * [Release-PINTING](https://github.com/42-PINTING/Release-PINTING) : Release를 위한 레포지토리
 * [FE-PINTING](https://github.com/42-PINTING/FE-PINTING)      : FE 개발을 위한 레포지토리
