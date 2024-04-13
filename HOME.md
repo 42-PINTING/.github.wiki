@@ -1,7 +1,7 @@
 PINTING 참여한 사람들
 * PM & design : 이상원
-* FE          : [하주영](https://github.com/contemplation-person), 원재윤
-* BE          : 김수환, 서정윤
+* FE          : [하주영](https://github.com/contemplation-person), [원재윤](https://github.com/mantoing)
+* BE          : [김수환](https://github.com/suhwan22), [서정윤](https://github.com/jeongyunnim)
 
 # [PINTING 개발자가 알아야 할 사항](https://github.com/42-PINTING/.github/wiki/Development-Notification)
 
